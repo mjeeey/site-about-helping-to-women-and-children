@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Крылья свободы – Волонтёрство</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to right, #e0eafc, #cfdef3);
+    }
+    .glow {
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 5px #93c5fd;
+      }
+      to {
+        text-shadow: 0 0 20px #3b82f6;
+      }
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      transition: all 0.3s ease-in-out;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+  <header class="bg-gradient-to-r from-sky-400 to-blue-600 py-8 shadow-lg">
+    <div class="max-w-6xl mx-auto text-center px-4">
+      <h1 class="text-5xl font-bold text-white glow">Стань частью «Крыльев свободы»</h1>
+      <p class="text-blue-100 mt-3 text-lg">Объединяем усилия, чтобы направить помощь туда, где она нужна больше всего</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="max-w-5xl mx-auto px-4 py-16" data-aos="fade-up">
+      <div class="bg-white/90 backdrop-blur p-10 rounded-3xl shadow-xl">
+        <h2 class="text-3xl font-bold text-blue-700 mb-6">Почему стоит стать волонтёром?</h2>
+        <ul class="list-disc pl-6 text-gray-700 space-y-2 text-lg">
+          <li>Вы станете частью доброй инициативы, которая помогает женщинам и детям находить надёжную помощь</li>
+          <li>Улучшите свои навыки коммуникации, лидерства и организации</li>
+          <li>Будете работать в дружной команде единомышленников</li>
+          <li>Получите благодарность и уважение от общества</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bg-gradient-to-tr from-blue-100 to-white py-16" data-aos="fade-up">
+      <div class="max-w-6xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-blue-800 mb-10">Как присоединиться к нам?</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-2xl shadow-xl card-hover" data-aos="zoom-in">
+            <h3 class="text-xl font-semibold text-blue-600 mb-2">1. Свяжитесь с нами</h3>
+            <p class="text-gray-600">Напишите в WhatsApp или позвоните по указанным номерам.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow-xl card-hover" data-aos="zoom-in" data-aos-delay="100">
+            <h3 class="text-xl font-semibold text-blue-600 mb-2">2. Пройдите инструктаж</h3>
+            <p class="text-gray-600">Мы расскажем, как можно участвовать и чем вы можете помочь.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow-xl card-hover" data-aos="zoom-in" data-aos-delay="200">
+            <h3 class="text-xl font-semibold text-blue-600 mb-2">3. Начинайте действовать</h3>
+            <p class="text-gray-600">Участвуйте в акциях, делитесь ресурсами, направляйте нуждающихся в надёжные центры.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-4 py-16" data-aos="fade-up">
+      <div class="bg-white/90 backdrop-blur-md p-10 rounded-3xl shadow-xl">
+        <h2 class="text-2xl font-bold text-blue-700 mb-4 text-center">Роль волонтёров в проекте</h2>
+        <p class="text-gray-700 text-lg leading-relaxed">
+          Проект «Крылья свободы» не оказывает помощь напрямую, но помогает женщинам и детям найти центры поддержки и безопасные ресурсы. Наши волонтёры играют ключевую роль в этом процессе. Они распространяют информацию, участвуют в просветительских мероприятиях, помогают наладить контакт между нуждающимися и организациями. Если у вас есть желание помогать, но нет специального образования — не страшно. Мы предоставим всё необходимое.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-800 py-8 mt-12">
+    <div class="max-w-6xl mx-auto text-center text-white text-sm">
+      © 2025 Крылья Свободы — Вместе мы направляем свет в жизни других.
+    </div>
+  </footer>
+
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

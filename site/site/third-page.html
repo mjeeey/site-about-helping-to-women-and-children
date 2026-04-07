@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Пожертвования | Крылья Свободы</title>
+  <style>
+    :root {
+      --main-color: #fcefe6;
+      --accent-color: #f9a825;
+      --text-color: #5d4037;
+      --glow-color: rgba(255, 193, 7, 0.6);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--main-color);
+      color: var(--text-color);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 700px;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      margin-bottom: 12px;
+      color: #bf360c;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    p {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      margin-bottom: 50px;
+      animation: fadeIn 2s ease-in;
+    }
+
+    .donate-box {
+      background: white;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px var(--glow-color);
+      animation: glow 3s ease-in-out infinite alternate;
+      transition: transform 0.3s ease;
+    }
+
+    .donate-box:hover {
+      transform: scale(1.02);
+    }
+
+    .donate-number {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #d84315;
+      margin-bottom: 20px;
+    }
+
+    .donate-button {
+      padding: 14px 32px;
+      background: var(--accent-color);
+      border: none;
+      color: white;
+      font-size: 1rem;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .donate-button:hover {
+      background: #f57f17;
+      transform: scale(1.05);
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #6d4c41;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    @keyframes glow {
+      from {
+        box-shadow: 0 0 15px rgba(255, 204, 128, 0.3);
+      }
+      to {
+        box-shadow: 0 0 40px rgba(255, 204, 128, 0.8);
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Поддержите «Крылья Свободы»</h1>
+    <p>
+      Мы не оказываем помощь напрямую — но помогаем женщинам и детям найти нужную поддержку. <br />
+      Ваш вклад помогает нам поддерживать платформу, распространять информацию и направлять нуждающихся туда, где им действительно помогут.
+    </p>
+
+    <div class="donate-box">
+      <div class="donate-number">Номер M-Банка: <strong>221131227</strong></div>
+      <button class="donate-button" onclick="copyAndRedirect()">Скопировать и перейти</button>
+    </div>
+
+    <div class="footer">Спасибо за вашу щедрость и веру в добро 💛</div>
+  </div>
+
+  <script>
+    function copyAndRedirect() {
+      const number = '221131227';
+      navigator.clipboard.writeText(number).then(() => {
+        window.open('https://mbank.kg', '_blank');
+        alert('Номер скопирован: ' + number);
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Крылья свободы – Волонтёрство</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    .pulse {
+      animation: pulse 2s infinite;
+    }
+    button:hover {
+      transform: scale(1.05);
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-white">
+  <header class="bg-blue-200 shadow-md py-6" data-aos="fade-down" data-aos-duration="1000">
+    <div class="max-w-6xl mx-auto text-center">
+      <h1 class="text-4xl font-bold text-blue-800 pulse">Присоединяйся к «Крыльям свободы»</h1>
+      <p class="text-gray-700 mt-2" data-aos="fade-up" data-aos-delay="200">Стань волонтёром и помоги сделать наш город безопаснее!</p>
+    </div>
+  </header>
+
+  <section class="max-w-4xl mx-auto px-4 py-16" data-aos="fade-up" data-aos-duration="800">
+    <div class="bg-white p-8 rounded-2xl shadow-lg">
+      <h2 class="text-2xl font-semibold text-blue-600 mb-4">Зачем становиться волонтёром?</h2>
+      <ul class="list-disc list-inside text-gray-700 space-y-2">
+        <li data-aos="fade-left" data-aos-delay="100">Внести вклад в защиту женщин и детей в городе Ош</li>
+        <li data-aos="fade-left" data-aos-delay="200">Получить ценный опыт и пройти обучение</li>
+        <li data-aos="fade-left" data-aos-delay="300">Познакомиться с единомышленниками и участвовать в мероприятиях</li>
+        <li data-aos="fade-left" data-aos-delay="400">Получить благодарственное письмо и рекомендательное письмо</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bg-blue-100 py-16" data-aos="fade-up" data-aos-duration="800">
+    <div class="max-w-3xl mx-auto text-center px-4">
+      <h2 class="text-2xl font-bold text-blue-700 mb-6">Как стать волонтёром?</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl shadow-md" data-aos="slide-up" data-aos-delay="100">
+          <h3 class="text-lg font-semibold text-blue-600 mb-2">1. Заполните форму</h3>
+          <p class="text-gray-600">Оставьте контактные данные и расскажите, почему хотите помочь.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md" data-aos="slide-up" data-aos-delay="200">
+          <h3 class="text-lg font-semibold text-blue-600 mb-2">2. Пройдите онлайн-инструктаж</h3>
+          <p class="text-gray-600">Мы вышлем вам инструкцию и расскажем, как вы можете участвовать.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md" data-aos="slide-up" data-aos-delay="300">
+          <h3 class="text-lg font-semibold text-blue-600 mb-2">3. Помогайте вместе с нами</h3>
+          <p class="text-gray-600">Примите участие в акциях, поддержке центров и работе с детьми и женщинами.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-4" data-aos="fade-up" data-aos-duration="800">
+    <div class="max-w-xl mx-auto bg-white p-8 rounded-2xl shadow-lg">
+      <h2 class="text-xl font-bold text-blue-700 mb-6 text-center">Оставьте заявку</h2>
+      <form id="volunteerForm" class="space-y-4">
+        <input type="text" id="name" placeholder="Ваше имя" class="w-full p-3 border border-gray-300 rounded" required data-aos="fade-right" data-aos-delay="100">
+        <input type="text" id="contact" placeholder="Номер телефона или Email" class="w-full p-3 border border-gray-300 rounded" required data-aos="fade-right" data-aos-delay="200">
+        <textarea id="reason" placeholder="Почему вы хотите стать волонтёром?" class="w-full p-3 border border-gray-300 rounded" rows="4" required data-aos="fade-right" data-aos-delay="300"></textarea>
+        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded hover:bg-blue-700 transition transform hover:scale-105" data-aos="zoom-in" data-aos-delay="400">Отправить заявку в WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+
+  <footer class="bg-blue-200 py-6 text-center text-blue-800 text-sm" data-aos="fade-up" data-aos-duration="800">
+    © 2025 Крылья Свободы. Все права защищены.
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true,
+      mirror: false
+    });
+    document.getElementById('volunteerForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const contact = document.getElementById('contact').value.trim();
+      const reason = document.getElementById('reason').value.trim();
+      const message = `Здравствуйте! Я хочу стать волонтёром в проекте "Крылья свободы".%0AИмя: ${name}%0AКонтакт: ${contact}%0AПричина: ${reason}`;
+      const phoneNumber = '996221131227';
+      const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>

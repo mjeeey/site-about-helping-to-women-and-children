@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контактные данные — Крылья свободы</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e0f8e9, #ffffff);
+      color: #1b4332;
+    }
+    .fade-in {
+      animation: fadeIn 1.5s ease-in-out both;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .glow {
+      box-shadow: 0 0 12px #95d5b2;
+      transition: box-shadow 0.3s ease;
+    }
+    .glow:hover {
+      box-shadow: 0 0 20px #2d6a4f;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-6">
+
+  <div class="max-w-4xl w-full bg-white rounded-3xl p-10 shadow-xl fade-in">
+    <h1 class="text-4xl font-bold text-center text-green-800 mb-6">Контактные данные</h1>
+    <p class="text-center text-green-600 mb-10">Свяжитесь с нашей командой через WhatsApp</p>
+
+    <div class="grid md:grid-cols-2 gap-6 text-green-700">
+      <div class="p-6 bg-green-50 rounded-xl glow">
+        <h2 class="text-lg font-semibold">Жазмина Абдыкасымова</h2>
+        <p>📱 <a href="https://wa.me/996221131227" target="_blank" class="underline">+996 221 131 227</a></p>
+      </div>
+
+      <div class="p-6 bg-green-50 rounded-xl glow">
+        <h2 class="text-lg font-semibold">Махбуба Жолдошбаева</h2>
+        <p>📱 <a href="https://wa.me/996222250507" target="_blank" class="underline">+996 222 250 507</a></p>
+      </div>
+
+      <div class="p-6 bg-green-50 rounded-xl glow">
+        <h2 class="text-lg font-semibold">Акбар Нишанов</h2>
+        <p>📱 <a href="https://wa.me/996554308009" target="_blank" class="underline">+996 554 308 009</a></p>
+      </div>
+
+      <div class="p-6 bg-green-50 rounded-xl glow">
+        <h2 class="text-lg font-semibold">Айлира Кайыпназарова</h2>
+        <p>📱 <a href="https://wa.me/996226737365" target="_blank" class="underline">+996 226 737 365</a></p>
+      </div>
+
+      <div class="p-6 bg-green-50 rounded-xl glow">
+        <h2 class="text-lg font-semibold">Айзирек Шакирова</h2>
+        <p>📱 <a href="https://wa.me/996707264894" target="_blank" class="underline">+996 707 264 894</a></p>
+      </div>
+
+      <div class="p-6 bg-green-50 rounded-xl glow">
+        <h2 class="text-lg font-semibold">Гулиза Жороева</h2>
+        <p>📱 <a href="https://wa.me/996221109420" target="_blank" class="underline">+996 221 109 420</a></p>
+      </div>
+
+     
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Поддержка для женщин и детей</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet"/>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #e6f9f0, #ffffff);
+    }
+
+    .glowing-text {
+      animation: glow-text 3s ease-in-out infinite alternate;
+    }
+
+    .glowing-button {
+      animation: pulse-shadow 2.5s ease-in-out infinite;
+    }
+
+    @keyframes glow-text {
+      from {
+        text-shadow: 0 0 10px #6ee7b7, 0 0 20px #34d399;
+      }
+      to {
+        text-shadow: 0 0 25px #10b981, 0 0 45px #059669;
+      }
+    }
+
+    @keyframes pulse-shadow {
+      0% {
+        box-shadow: 0 0 8px #6ee7b7, 0 0 15px #34d399;
+      }
+      100% {
+        box-shadow: 0 0 18px #10b981, 0 0 30px #059669;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <section class="py-20 px-4" id="support">
+    <div class="max-w-6xl mx-auto" data-aos="fade-up" data-aos-duration="1000">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-green-700 text-center mb-12 glowing-text">
+        Свет надежды: мы покажем путь
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+        <!-- Левая колонка -->
+        <div class="bg-white rounded-3xl shadow-xl p-10 space-y-6" data-aos="fade-right">
+          <h3 class="text-2xl font-bold text-green-600">Мы не центр помощи. Мы — ваш проводник к ним.</h3>
+          <p class="text-gray-800 leading-relaxed">
+            <strong>«Крылья свободы»</strong> — это не медицинская или юридическая служба. Мы — мост между вами и реальной помощью.
+            Наша цель — <strong>дать вам инструменты</strong>, чтобы вы знали, куда обращаться.
+          </p>
+          <ul class="list-disc list-inside text-gray-700 space-y-2">
+            <li>Доступ к проверенным центрам поддержки</li>
+            <li>Конфиденциальные рекомендации и информация</li>
+            <li>Гид по правам женщин и детей</li>
+            <li>Контакты горячих линий и кризисных центров</li>
+          </ul>
+        </div>
+
+        <!-- Правая колонка -->
+        <div class="bg-green-100 rounded-3xl p-10 shadow-lg" data-aos="fade-left">
+          <h3 class="text-2xl font-bold text-green-800 mb-4">Ты не одна. Мы рядом.</h3>
+          <p class="text-gray-800 leading-relaxed italic">
+            Даже если кажется, что выхода нет — он есть. Ты заслуживаешь безопасности, уважения и поддержки.
+          </p>
+          <p class="mt-4 text-gray-700">
+            Иногда всё, что нужно — это знать, куда повернуть. Мы поможем тебе <strong>найти путь</strong> — к людям, которые знают, как поддержать.
+            Мы вдохновим тебя на шаг вперёд — с верой, что жизнь может быть другой. Ты уже начала — просто продолжай.
+          </p>
+          <a href="https://wa.me/996221131227?text=Здравствуйте! Мне нужна информация, как получить помощь. Проект «Крылья свободы»."
+             target="_blank"
+             class="inline-block mt-6 bg-green-600 hover:bg-green-700 text-white font-semibold text-lg px-6 py-3 rounded-lg shadow-lg transition duration-300 glowing-button">
+            Написать нам в WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
